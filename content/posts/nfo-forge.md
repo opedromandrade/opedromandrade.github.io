@@ -2,6 +2,7 @@
 date = '2026-09-20T22:39:05+01:00'
 draft = false
 title = 'Nfo Forge'
+tags = ["coding", "mp3"]
 +++
 {{< figure src="/img/nfoforge.jpg" alt="nfoforge" width="640" >}}
 

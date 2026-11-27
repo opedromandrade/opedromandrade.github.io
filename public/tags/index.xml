@@ -44,6 +44,20 @@
 				<description></description>
 			</item>
 			<item>
+				<title>Coding</title>
+				<link>http://localhost:1313/tags/coding/</link>
+				<pubDate>Sun, 20 Sep 2026 22:39:05 +0100</pubDate>
+				<guid>http://localhost:1313/tags/coding/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mp3</title>
+				<link>http://localhost:1313/tags/mp3/</link>
+				<pubDate>Sun, 20 Sep 2026 22:39:05 +0100</pubDate>
+				<guid>http://localhost:1313/tags/mp3/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Personal</title>
 				<link>http://localhost:1313/tags/personal/</link>
 				<pubDate>Tue, 15 Sep 2026 10:50:10 +0100</pubDate>
