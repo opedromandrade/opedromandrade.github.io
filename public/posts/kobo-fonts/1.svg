@@ -1,0 +1,92 @@
+<svg width="1200" height="400" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="400" fill="#fbf8e6"/>
+
+  <style>
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    .cursor {
+      animation: blink 1s step-end infinite;
+    }
+  </style>
+
+  <!-- Top Command Line -->
+  <text x="50" y="50" font-family="monospace" font-size="20" fill="#b88f6b">
+    <tspan font-weight="bold">pedro@github.io:</tspan>~$bo --install-fonts kf-core
+  </text>
+  <!-- Blinking Cursor -->
+  <rect x="565" y="35" width="12" height="20" fill="#d4a373" class="cursor"/>
+  
+  <!-- Decorative Dots -->
+  <circle cx="100" cy="70" r="4" fill="#dce1c3"/>
+  <circle cx="1100" cy="70" r="4" fill="#dce1c3"/>
+  <circle cx="150" cy="100" r="4" fill="#e8cba7"/>
+
+  <!-- Title -->
+  <text x="600" y="100" text-anchor="middle" font-family="serif" font-weight="bold" font-size="48" fill="#5b6340" letter-spacing="2">INSTALL CUSTOM FONTS</text>
+  <text x="600" y="140" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="20" fill="#b88f6b" letter-spacing="2">DRAG. DROP. READ.</text>
+
+  <!-- Arrow Path -->
+  <line x1="470" y1="260" x2="800" y2="260" stroke="#d4a373" stroke-width="4" stroke-dasharray="8,4"/>
+  <polygon points="800,252 815,260 800,268" fill="#d4a373"/>
+  
+  <!-- Arrow Text -->
+  <text x="660" y="240" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="18" fill="#b88f6b">fonts/</text>
+
+  <!-- COMPUTER (Left) -->
+  <g id="computer">
+    <!-- Laptop Base -->
+    <rect x="100" y="340" width="340" height="20" rx="10" fill="#b8c89e"/>
+    <rect x="230" y="340" width="80" height="6" rx="3" fill="#d4a373"/>
+    <!-- Laptop Screen Bezel -->
+    <rect x="120" y="160" width="300" height="180" rx="15" fill="#fff" stroke="#b8c89e" stroke-width="8"/>
+    <!-- Screen Content -->
+    <rect x="135" y="175" width="270" height="150" fill="#fbf8e6" rx="5"/>
+    
+    <!-- Font File Icons -->
+    <!-- File A -->
+    <rect x="160" y="195" width="70" height="90" rx="8" fill="#c98d62"/>
+    <text x="195" y="240" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="36" fill="#fbf8e6">A</text>
+    <text x="195" y="265" text-anchor="middle" font-family="monospace" font-size="12" fill="#5b6340">.ttf</text>
+    
+    <!-- File B -->
+    <rect x="240" y="195" width="70" height="90" rx="8" fill="#e3e8d4"/>
+    <text x="275" y="240" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="36" fill="#5b6340">B</text>
+    <text x="275" y="265" text-anchor="middle" font-family="monospace" font-size="12" fill="#5b6340">.otf</text>
+    
+    <!-- File C -->
+    <rect x="320" y="195" width="70" height="90" rx="8" fill="#f4e8d3"/>
+    <text x="355" y="240" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="36" fill="#c98d62">C</text>
+    <text x="355" y="265" text-anchor="middle" font-family="monospace" font-size="12" fill="#5b6340">.otf</text>
+  </g>
+  
+  <!-- Label -->
+  <text x="270" y="390" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="14" fill="#5b6340" letter-spacing="1">COMPUTER</text>
+
+  <!-- E-READER (Right) -->
+  <g id="ereader">
+    <!-- Device Body -->
+    <rect x="900" y="150" width="160" height="200" rx="15" fill="#b8c89e" stroke="#d4a373" stroke-width="4"/>
+    
+    <!-- Screen -->
+    <rect x="910" y="165" width="140" height="150" rx="5" fill="#fff"/>
+    
+    <!-- Screen Content: Text Lines -->
+    <rect x="920" y="185" width="110" height="6" rx="3" fill="#c4c4c4"/>
+    <rect x="920" y="200" width="95" height="6" rx="3" fill="#c4c4c4"/>
+    <rect x="920" y="215" width="80" height="6" rx="3" fill="#c4c4c4"/>
+    
+    <!-- Screen Content: Sample Text -->
+    <text x="920" y="275" font-family="serif" font-weight="bold" font-size="42" fill="#5b6340">Ag</text>
+    <text x="995" y="275" font-family="serif" font-weight="bold" font-size="36" fill="#c98d62">fi</text>
+    
+    <!-- Home Button -->
+    <circle cx="965" cy="335" r="8" fill="none" stroke="#d4a373" stroke-width="2"/>
+  </g>
+
+  <!-- Label -->
+  <text x="980" y="390" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="14" fill="#5b6340" letter-spacing="1">KOBO e-READER</text>
+
+</svg>
