@@ -2,6 +2,7 @@
 date = '2026-10-15T15:27:15+01:00'
 draft = false
 title = 'Obsidian Rclone Sync'
+tags = ["markdown", "obsidian", "tutorial"]
 +++
 
 {{< figure src="obsidianrclone.svg" alt="obsidianrclone" >}}

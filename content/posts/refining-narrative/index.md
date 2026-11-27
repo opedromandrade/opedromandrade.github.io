@@ -2,6 +2,7 @@
 date = '2026-09-25T10:27:38+01:00'
 draft = false
 title = 'Refining the Narrative'
+tags = ["markdown", "tutorial"]
 +++
 {{< figure src="cv+markdown.svg" alt="cv+markdown" >}}
 

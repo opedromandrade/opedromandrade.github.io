@@ -2,7 +2,9 @@
 title: "Hello World"
 date: 2026-07-14T12:00:00+01:00
 draft: false
+tags: ["personal"]
 ---
+
 {{< figure src="hello.jpg" alt="nfoforge" width="400" >}}
 
 This is my first post on my new Hugo website! Testing this out before fully migrating from [WordPress](https://wordpress.com/). :)

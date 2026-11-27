@@ -2,6 +2,7 @@
 date = '2026-09-15T10:50:10+01:00'
 draft = false
 title = 'GitHub Activity Update'
+tags = ["personal"]
 +++
 The last few weeks have been quite busy with GitHub activity 📦
 

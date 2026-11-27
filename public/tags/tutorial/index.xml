@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tutorial on pedro andrade</title>
+		<link>http://localhost:1313/tags/tutorial/</link>
+		<description>Recent content in Tutorial on pedro andrade</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+			<copyright>- pedro andrade</copyright>
+		
+		
+			<lastBuildDate>Fri, 27 Nov 2026 21:33:25 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/tutorial/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>How to Install Fonts on Your Kobo</title>
+				<link>http://localhost:1313/posts/kobo-fonts/</link>
+				<pubDate>Fri, 27 Nov 2026 21:33:25 +0000</pubDate>
+				<guid>http://localhost:1313/posts/kobo-fonts/</guid>
+				<description>&lt;figure&gt;&lt;img src=&#34;http://localhost:1313/posts/kobo-fonts/kfonts.svg&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;kfonts&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;p&gt;A simple, no-nonsense guide for Kobo e-readers. No KOReader, no third-party apps — just you, your computer, and a USB cable. 🛠️&lt;/p&gt;&#xA;&lt;p&gt;If you use your Kobo a lot and get tired of the default fonts from publishers or Kobo itself — or you just really like type and consider yourself a bit of a typography nerd — then you might want to install some extra fonts. And of course, there&amp;rsquo;s always the &amp;ldquo;because I&amp;rsquo;m a geek and I tinkerer&amp;rdquo; reason. That one&amp;rsquo;s plenty valid on its own.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Obsidian Rclone Sync</title>
+				<link>http://localhost:1313/posts/obsidian-rclone-sync/</link>
+				<pubDate>Thu, 15 Oct 2026 15:27:15 +0100</pubDate>
+				<guid>http://localhost:1313/posts/obsidian-rclone-sync/</guid>
+				<description>&lt;figure&gt;&lt;img src=&#34;http://localhost:1313/posts/obsidian-rclone-sync/obsidianrclone.svg&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;obsidianrclone&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;h1 id=&#34;syncing-obsidian-between-windows-and-iphone-with-rclone--icloud-drive&#34;&gt;Syncing Obsidian Between Windows and iPhone with rclone + iCloud Drive&lt;/h1&gt;&#xA;&lt;p&gt;&lt;em&gt;A workaround for people who want cross-device Obsidian sync without paying for Obsidian Sync — and without touching Dropbox or Google.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;the-honest-preamble-&#34;&gt;The Honest Preamble ⚠️&lt;/h2&gt;&#xA;&lt;p&gt;Let me be upfront before you spend an hour on this: &lt;strong&gt;this setup is a hack, and it has sharp edges.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;Obsidian officially warns that using iCloud Drive on Windows can lead to file duplication or corruption. The rclone iCloud backend is still labeled &lt;strong&gt;BETA&lt;/strong&gt;. And there&amp;rsquo;s a known permission bug where files uploaded from Windows via rclone can become &lt;strong&gt;read-only on iOS&lt;/strong&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Md to Pdf - Converting simple Markdown to Styled .pdf</title>
+				<link>http://localhost:1313/posts/md-to-pdf/</link>
+				<pubDate>Mon, 12 Oct 2026 21:28:44 +0100</pubDate>
+				<guid>http://localhost:1313/posts/md-to-pdf/</guid>
+				<description>&lt;figure&gt;&lt;img src=&#34;http://localhost:1313/posts/md-to-pdf/md2pdf.svg&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;md2pdf&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;p&gt;It wasn&amp;rsquo;t an easy task to properly export my first &lt;strong&gt;bland&lt;/strong&gt; CV to PDF. 📄 Markdown, as &lt;a href=&#34;https://opedromandrade.github.io/posts/refining-narrative/&#34;&gt;said previously&lt;/a&gt;, is super simple, clear, and intentional. But its output in terms of style can be lacking, to say the least. 🎨&lt;/p&gt;&#xA;&lt;p&gt;So, &lt;a href=&#34;https://pandoc.org/&#34;&gt;Pandoc&lt;/a&gt; can do something about it—if—and it’s a big if—you have a good styling &lt;code&gt;.css&lt;/code&gt; file. 💅&lt;/p&gt;&#xA;&lt;p&gt;The approach is quite simple:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;strong&gt;Check the MD content&lt;/strong&gt; (let&amp;rsquo;s call it &lt;code&gt;resume.md&lt;/code&gt;): Once you&amp;rsquo;re happy with the content, move on to the next phase. Always ask multiple trusted friends, your partner, or whoever to take a look at the information in &lt;code&gt;resume.md&lt;/code&gt;. Read it and rework it &lt;em&gt;ad nauseam&lt;/em&gt;.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Get your hands on a good, or at least better, stylesheet.&lt;/strong&gt; I found this randomly when I searched for MD-to-PDF resume templates, and I was given the answer of using a CSS file. 🎭&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Testing and improving CSS:&lt;/strong&gt; Pretty self-explanatory. 🛠️&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Now, the process to produce a fine, simple CSS-styled &lt;code&gt;resume.pdf&lt;/code&gt; is quite easy:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Refining the Narrative</title>
+				<link>http://localhost:1313/posts/refining-narrative/</link>
+				<pubDate>Fri, 25 Sep 2026 10:27:38 +0100</pubDate>
+				<guid>http://localhost:1313/posts/refining-narrative/</guid>
+				<description>&lt;figure&gt;&lt;img src=&#34;http://localhost:1313/posts/refining-narrative/cv&amp;#43;markdown.svg&#34;&#xA;&#x9;&#x9;&#x9;alt=&#34;cv&amp;#43;markdown&#34;&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;p&gt;I&amp;rsquo;ve been working and polishing my CV lately: tightening the content, reviewing every line. It’s a work in progress labor.&#xA;It&amp;rsquo;s tricky task and when you’re my age you need to know what to cull and what to keep. What to rewrite and what to set in stone. There&amp;rsquo;s no exact formula for a CV that lands you a new or better job. 🤷&lt;/p&gt;&#xA;&lt;p&gt;Since I&amp;rsquo;ve been a busy bee on GitHub anyway and writing everything in &lt;a href=&#34;https://en.wikipedia.org/wiki/Markdown&#34;&gt;Markdown&lt;/a&gt; —  even started using &lt;a href=&#34;https://en.wikipedia.org/wiki/Obsidian_(software)&#34;&gt;Obsidian&lt;/a&gt; — I thought: why not use Markdown to write and work on my CV?&#xA;So I decided to rewrite the whole thing to &lt;a href=&#34;https://en.wikipedia.org/wiki/Markdown&#34;&gt;Markdown&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

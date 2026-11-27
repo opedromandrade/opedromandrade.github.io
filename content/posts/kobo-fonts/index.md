@@ -2,6 +2,7 @@
 date = '2026-11-27T21:33:25Z'
 draft = false
 title = 'How to Install Fonts on Your Kobo'
+tags = ["kobo", "tutorial"]
 +++
 
 {{< figure src="kfonts.svg" alt="kfonts" >}}
